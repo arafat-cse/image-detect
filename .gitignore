@@ -42,3 +42,4 @@ Thumbs.db
 # Large local datasets/images
 dataset/
 tomato leaf healthy/
+models/
